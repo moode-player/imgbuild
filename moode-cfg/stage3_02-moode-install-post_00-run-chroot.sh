@@ -55,9 +55,9 @@ apt-mark hold caps
 ################################################################################
 echo "Libasound: install 1.2.14-1+rpt1moode1"
 apt -y install \
-	libasound2-dev=1.2.14-1+rpt1moode1 \
-	libasound2-data=1.2.14-1+rpt1moode1 \
-	libasound2t64=1.2.14-1+rpt1moode1 \
+	libasound2-dev=1.2.14-1+rpt1moode2 \
+	libasound2-data=1.2.14-1+rpt1moode2 \
+	libasound2t64=1.2.14-1+rpt1moode2 \
 	--allow-downgrades
 echo "Libasound: apply package hold"
 apt-mark hold libasound2-dev libasound2-data libasound2t64
