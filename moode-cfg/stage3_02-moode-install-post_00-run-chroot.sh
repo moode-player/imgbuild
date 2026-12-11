@@ -41,16 +41,6 @@ KERNEL_VERSION_PKG_SMALL=$(echo $KERNEL_PKG_VERSION | sed -r "s/[0-9]:([0-9][.][
 #apt-mark hold chromium chromium-common chromium-l10n chromium-sandbox rpi-chromium-mods
 
 ################################################################################
-# Install caps
-################################################################################
-echo "Caps: install 0.9.26-1moode1"
-apt-get -y install \
-	caps=0.9.26-1moode1 \
-	--allow-downgrades
-echo "Caps: apply package hold"
-apt-mark hold caps
-
-################################################################################
 # Install libasound
 ################################################################################
 echo "Libasound: install 1.2.14-1+rpt1moode1"
