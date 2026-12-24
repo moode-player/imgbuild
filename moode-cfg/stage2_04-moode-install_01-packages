@@ -29,6 +29,7 @@ fonts-unfonts-core
 fonts-unfonts-core
 fonts-lato
 git
+# headbox
 id3v2
 inotify-tools
 jq
