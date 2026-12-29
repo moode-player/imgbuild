@@ -26,7 +26,6 @@ python3-mpd=3.1.1-2
 peppy-alsa=2026.07.26-1moode1
 peppy-meter=2026.12.03-1moode1
 peppy-spectrum=2024.5.26-1moode1
-pleezer=0.19.1-1moode1
 nqptp=1.2.9-1moode1
 shairport-sync=5.8.2-1moode1
 shairport-sync-metadata-reader=2.0.1~git20261003.99a5935-1moode1
